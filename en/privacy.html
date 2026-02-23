@@ -7,6 +7,68 @@
     <title>Privacy Policy - Gongon App Legal</title>
     <link rel="stylesheet" href="../style.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        .privacy-section {
+            margin-bottom: 32px;
+            line-height: 1.8;
+        }
+
+        .privacy-section h3 {
+            margin-bottom: 16px;
+            font-size: 1.25rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+
+        .privacy-section p {
+            margin-bottom: 16px;
+        }
+
+        .privacy-section ul {
+            padding-left: 24px;
+            margin-bottom: 16px;
+        }
+
+        .privacy-section li {
+            margin-bottom: 8px;
+        }
+
+        table.privacy-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 16px;
+            overflow-x: auto;
+            display: block;
+        }
+
+        table.privacy-table th,
+        table.privacy-table td {
+            border: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        table.privacy-table th {
+            background-color: var(--bg-color);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        @media (min-width: 640px) {
+            table.privacy-table {
+                display: table;
+            }
+        }
+
+        .highlight-notice {
+            padding: 16px;
+            background-color: rgba(66, 153, 225, 0.1);
+            border-left: 4px solid var(--primary-color);
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 16px;
+        }
+    </style>
 </head>
 
 <body>
@@ -22,7 +84,73 @@
         <main class="content fade-in">
             <h2>Privacy Policy</h2>
             <div class="text-content">
-                <p>Privacy policy content only</p>
+                <p>Last Updated: February 23, 2026</p>
+
+                <div class="privacy-section">
+                    <h3>1. Information Collection and Use</h3>
+                    <p>Our app collects and uses the following information to provide and improve our services.</p>
+
+                    <div class="highlight-notice">
+                        <strong>[IMPORTANT] Regarding your memos:</strong><br>
+                        Data such as memos entered into our app is saved locally on your device. <strong>It is never
+                            transmitted to our servers.</strong>
+                    </div>
+
+                    <ul>
+                        <li><strong>Usage Data:</strong> Interaction events, screen transitions, application usage
+                            context, etc. We use this to analyze usage trends and improve app features.</li>
+                        <li><strong>Crash Data:</strong> Crash logs, device information, context at the time of the
+                            crash, etc. We use this to investigate and fix bugs, enhancing app stability.</li>
+                    </ul>
+                </div>
+
+                <div class="privacy-section">
+                    <h3>2. External Data Transmission and Third-Party Provision</h3>
+                    <p>Our app transmits information to the following external services for quality improvement and
+                        usage analysis.</p>
+                    <table class="privacy-table">
+                        <thead>
+                            <tr>
+                                <th>Service Name (Provider)</th>
+                                <th>Examples of Transmitted Information</th>
+                                <th>Purpose of Use</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Firebase Analytics<br><small>(Google LLC)</small></td>
+                                <td>Interaction events, screen transitions, usage context, anonymous device info</td>
+                                <td>To analyze app usage trends and improve features</td>
+                            </tr>
+                            <tr>
+                                <td>Firebase Crashlytics<br><small>(Google LLC)</small></td>
+                                <td>Crash logs, device info, context at the time of crash</td>
+                                <td>To investigate and fix bugs, and to improve stability</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p>Except for the above, we do not provide collected information to third parties in principle,
+                        unless required by law or for other valid legal reasons.</p>
+                </div>
+
+                <div class="privacy-section">
+                    <h3>3. Regarding Advertisement (Not Currently Implemented)</h3>
+                    <p><strong>At this time, our app does not use any third-party advertising networks (e.g., ad
+                            SDKs).</strong></p>
+                    <p>Should we introduce advertisements in the future, the following information may be processed:</p>
+                    <ul>
+                        <li>Advertising Identifiers (IDFA / AAID, etc.)</li>
+                        <li>Device information, IP addresses, etc.</li>
+                    </ul>
+                    <p>We will clearly specify the use of advertising and whether it is personalized, and update this
+                        Privacy Policy accordingly at that time.</p>
+                </div>
+
+                <div class="privacy-section">
+                    <h3>4. Contact Us</h3>
+                    <p>If you have any questions about this Privacy Policy, please contact us.</p>
+                    <p>Please use our <a href="contact.html">Contact Page</a> to reach out.</p>
+                </div>
             </div>
         </main>
     </div>
