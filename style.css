@@ -150,6 +150,10 @@ h2 {
     list-style: none;
 }
 
+.service-list li + li {
+    margin-top: 16px;
+}
+
 .service-item {
     display: flex;
     justify-content: space-between;

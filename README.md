@@ -8,3 +8,7 @@ https://ymgn.github.io/gongon-app-legal/
 
 - サポートURL: https://ymgn.github.io/gongon-app-legal/apps/com.ymgn.nambo_memo/support.html
 - プライバシーポリシーURL: https://ymgn.github.io/gongon-app-legal/apps/com.ymgn.nambo_memo/
+
+## MeetFocusFilter
+
+- プライバシーポリシーURL: https://ymgn.github.io/gongon-app-legal/apps/meet-focus-filter/
