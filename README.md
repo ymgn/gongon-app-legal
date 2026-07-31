@@ -4,6 +4,10 @@
 
 https://ymgn.github.io/gongon-app-legal/
 
+## トキワケ
+
+- プライバシーポリシーURL: https://ymgn.github.io/gongon-app-legal/apps/com.ymgn.tokiwake/
+
 ## なんぼメモ
 
 - サポートURL: https://ymgn.github.io/gongon-app-legal/apps/com.ymgn.nambo_memo/support.html
